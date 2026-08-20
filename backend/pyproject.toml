@@ -1,0 +1,19 @@
+[project]
+name = "thorneai-backend"
+version = "0.1.0"
+description = "Job-readiness learning platform API (K-12, IDD-inclusive)"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn[standard]>=0.30.0",
+    "pydantic>=2.9.0",
+]
+
+[dependency-groups]
+dev = [
+    "pyright",
+]
+
+[tool.uv.sources]
+# Force uv to use the project's pyproject.toml for dependency resolution
